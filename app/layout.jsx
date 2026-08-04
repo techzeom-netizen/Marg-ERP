@@ -23,7 +23,7 @@ export const metadata = {
       },
     ],
     shortcut: "/assets/images/FAVIC.svg",
-    apple: "/assets/images/ZeomTechLogo.png",
+    apple: "/assets/images/MargERPLogo.png",
   },
   manifest: "/manifest.webmanifest",
 };

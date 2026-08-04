@@ -32,7 +32,7 @@ const ContactUs = () => {
       message: Yup.string().required("Tell us about your project"),
     }),
     onSubmit: (values) => {
-      const message = `Hello ZeomTech, 
+      const message = `Hello Marg ERP, 
 Name: ${values.fullName}
 Phone: ${values.phone}
 Email: ${values.email}
@@ -167,10 +167,10 @@ Message: ${values.message}`;
                   className="w-9 h-9 rounded-full bg-[#0E9E76] flex items-center justify-center font-semibold text-white text-sm"
                   style={{ fontFamily: "'Space Grotesk', sans-serif" }}
                 >
-                  Z
+                  M
                 </div>
                 <div>
-                  <p className="text-[#101A2B] text-sm font-medium">ZeomTech</p>
+                  <p className="text-[#101A2B] text-sm font-medium">Marg ERP</p>
                   <p className="text-[#0E9E76] text-[11px] font-mono">online</p>
                 </div>
               </div>
@@ -182,7 +182,7 @@ Message: ${values.message}`;
                     style={{ animation: "zt-rise 0.25s ease-out" }}
                   >
                     <p className="text-[rgb(18,53,40)] text-[13px] leading-relaxed whitespace-pre-line font-mono">
-                      Hello ZeomTech,{"\n"}
+                      Hello Marg ERP,{"\n"}
                       {values.fullName && `Name: ${values.fullName}\n`}
                       {values.phone && `Phone: ${values.phone}\n`}
                       {values.email && `Email: ${values.email}\n`}

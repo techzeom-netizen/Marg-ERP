@@ -19,12 +19,12 @@ export function buildOrganizationSchema() {
     "@type": ["Organization", "ProfessionalService"],
     "@id": organizationId,
     name: siteName,
-    legalName: "ZeomTech",
+    legalName: "Marg ERP",
     url: siteUrl,
-    logo: absoluteUrl("/assets/images/ZeomTechLogo.png"),
+    logo: absoluteUrl("/assets/images/MargERPLogo.png"),
     image: absoluteUrl("/seo-preview.png"),
     description:
-      "ZeomTech is a custom software development company providing web development, mobile app development, cloud, DevOps, and enterprise software services.",
+      "Marg ERP provides GST billing, inventory management, accounting, e-invoicing, payment reconciliation and ERP software solutions for retail, distribution and manufacturing businesses.",
     email: businessEmail,
     telephone: businessPhone,
     priceRange: "$$",
@@ -36,14 +36,14 @@ export function buildOrganizationSchema() {
     },
     areaServed: serviceAreas,
     knowsAbout: [
-      "Custom software development",
-      "Web development",
-      "Mobile app development",
-      "Cloud architecture",
-      "DevOps",
-      "React development",
-      "Next.js development",
-      "UI and UX design",
+      "GST billing software",
+      "Inventory management",
+      "Accounting software",
+      "E-invoicing",
+      "Retail ERP",
+      "Distribution ERP",
+      "Manufacturing ERP",
+      "Payment reconciliation",
     ],
     makesOffer: seoServices.map((service) => ({
       "@type": "Offer",
@@ -54,7 +54,7 @@ export function buildOrganizationSchema() {
         url: absoluteUrl(service.path),
       },
     })),
-    sameAs: ["https://www.linkedin.com/in/codeflex-devs-4anss/"],
+    sameAs: ["https://margcompusoft.com/"],
   };
 }
 
@@ -77,7 +77,7 @@ export function buildServiceCatalogSchema(services = seoServices) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "ZeomTech software development services",
+    name: "Marg ERP software solutions",
     itemListElement: services.map((service, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -165,7 +165,7 @@ export function buildArticleSchema(blog) {
       name: siteName,
       logo: {
         "@type": "ImageObject",
-        url: absoluteUrl("/assets/images/ZeomTechLogo.png"),
+        url: absoluteUrl("/assets/images/MargERPLogo.png"),
       },
     },
     mainEntityOfPage: absoluteUrl(`/blogs/${blog.slug}`),

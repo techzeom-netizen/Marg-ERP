@@ -24,8 +24,8 @@ export default function Blogs() {
               Practical Ideas for Better Digital Products
             </h1>
             <p className="mt-4 text-base leading-7 text-slate-600 md:text-lg">
-              Guides from ZeomTech on websites, apps, cloud systems, software
-              delivery, and digital growth.
+              Guides from Marg ERP on GST billing, inventory, accounting,
+              retail operations, and business growth.
             </p>
           </div>
         </div>

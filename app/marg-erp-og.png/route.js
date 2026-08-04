@@ -4,7 +4,7 @@ import path from "path";
 export const runtime = "nodejs";
 
 export async function GET() {
-  const imagePath = path.join(process.cwd(), "public", "zeomtech-og.png");
+  const imagePath = path.join(process.cwd(), "public", "marg-erp-og.png");
   const image = await readFile(imagePath);
 
   return new Response(new Uint8Array(image), {

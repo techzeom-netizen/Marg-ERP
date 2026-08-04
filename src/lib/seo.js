@@ -1,4 +1,4 @@
-export const siteUrl = "https://marg-erp.local";
+export const siteUrl = "https://marg-erp.vercel.app";
 const siteName = "Marg ERP";
 const defaultAuthor = "Marg ERP";
 const defaultThemeColor = "#d91f2b";
@@ -23,19 +23,19 @@ export const serviceAreas = [
 
 export const commonSeoFaqs = [
   {
-    question: "What services does ZeomTech provide?",
+    question: "What does Marg ERP provide?",
     answer:
-      "ZeomTech provides custom web development, mobile app development, cloud and DevOps services, UI and UX design, and custom software development for startups and growing businesses.",
+      "Marg ERP provides GST billing, inventory management, accounting, e-invoicing, payment reconciliation and ERP software workflows for retail, distribution and manufacturing businesses.",
   },
   {
-    question: "Does ZeomTech build SEO-friendly websites?",
+    question: "Does Marg ERP support GST billing?",
     answer:
-      "Yes. ZeomTech builds websites with clean metadata, structured content, fast loading pages, mobile-friendly layouts, internal links, and technical SEO foundations.",
+      "Yes. Marg ERP supports GST invoices, e-way bills, e-invoicing, accounting reports and return-related workflows.",
   },
   {
-    question: "Can ZeomTech work with clients outside India?",
+    question: "Is Marg ERP suitable for small businesses?",
     answer:
-      "Yes. ZeomTech works with clients in India and international markets through remote product strategy, design, development, and cloud delivery workflows.",
+      "Yes. Marg ERP is designed for small and medium businesses that need fast billing, stock control, customer accounts and simple business reports.",
   },
 ];
 
@@ -44,7 +44,7 @@ export const seoImages = {
   about: "/assets/images/about-us.png",
   discover: "/assets/images/coding.png",
   tech: "/assets/images/next.png",
-  contact: "/assets/images/ZeomTechLogo.png",
+  contact: "/assets/images/MargERPLogo.png",
   blogs: "/assets/images/dataShare.png",
   webDevelopment: "/assets/images/landing01.png",
   cloud: "/assets/images/aws.jpg",
@@ -140,7 +140,7 @@ const previewImage = {
   width: 1200,
   height: 630,
   type: "image/png",
-  alt: "ZeomTech web, app, cloud, and software development",
+  alt: "Marg ERP billing, inventory and accounting software",
 };
 
 export function createSeoMetadata({
@@ -189,8 +189,8 @@ export function createSeoMetadata({
     authors: [{ name: author }],
     creator: author,
     publisher: siteName,
-    category: "technology",
-    classification: "Software development, web development, mobile app development, cloud consulting",
+    category: "business software",
+    classification: "GST billing, accounting, inventory management, ERP software",
     robots,
     alternates: {
       canonical: url,
@@ -221,7 +221,7 @@ export function createSeoMetadata({
       title,
       description,
       images: [imageUrl],
-      creator: "@zeomtech",
+      creator: "@margerp",
     },
     other: {
       "og:image:secure_url": imageUrl,
@@ -253,89 +253,89 @@ export const pageSeo = {
     ],
   },
   about: {
-    title: "About ZeomTech | Digital Product Strategy and Engineering Team",
+    title: "About Marg ERP | Billing, Inventory and Accounting Software",
     description:
-      "Meet ZeomTech's product strategists, designers, developers, and cloud engineers building reliable websites, apps, and custom software for modern businesses.",
+      "Learn about Marg ERP billing, inventory, accounting and GST software for retailers, distributors and manufacturers.",
     path: "/about",
     image: seoImages.about,
-    imageAlt: "ZeomTech team and digital product culture",
+    imageAlt: "Marg ERP business software overview",
     keywords: [
-      "about ZeomTech",
-      "digital product team",
-      "software engineering company",
-      "web design agency Bengaluru",
-      "technology consulting team",
-      "software development company Bengaluru",
+      "about Marg ERP",
+      "billing software company",
+      "GST software India",
+      "inventory software company",
+      "accounting software India",
+      "ERP software India",
     ],
   },
   discover: {
-    title: "Software Development Services | Web, App, Cloud, and Enterprise Solutions",
+    title: "Marg ERP Solutions | Retail, Distribution and Manufacturing Software",
     description:
-      "Explore ZeomTech services for custom web development, mobile app development, cloud infrastructure, enterprise software, UI/UX, and digital transformation.",
+      "Explore Marg ERP solutions for retail billing, distribution management, manufacturing inventory, GST accounting and business automation.",
     path: "/discover",
     image: seoImages.discover,
     imageAlt: "Custom software and IT solution development",
     keywords: [
-      "IT solutions company",
-      "custom software development",
-      "software development services India",
-      "custom web development company",
-      "cloud consulting services",
-      "mobile app development company",
-      "enterprise software development",
-      "web app development services",
-      "digital transformation partner",
+      "Marg ERP solutions",
+      "retail billing software",
+      "distribution management software",
+      "manufacturing inventory software",
+      "GST accounting software",
+      "business automation software",
+      "ERP for distributors",
+      "ERP for manufacturers",
+      "ERP for retailers",
     ],
   },
   tech: {
-    title: "Technology Stack | React, Next.js, Cloud, and Backend Tools",
+    title: "Marg ERP Features | Billing, Inventory, GST and Reports",
     description:
-      "See the modern technologies ZeomTech uses for scalable React, Next.js, backend, cloud, database, DevOps, and mobile application development.",
+      "See Marg ERP features for billing, barcode inventory, GST filing, mobile apps, digital payments, reports and ERP-to-ERP ordering.",
     path: "/techwelove",
     image: seoImages.tech,
     imageAlt: "Next.js and modern development technology stack",
     keywords: [
-      "ZeomTech technology stack",
-      "React development services",
-      "Next.js developers",
-      "AWS cloud development",
-      "full stack development company",
-      "React development company India",
-      "backend development tools",
-      "DevOps technology stack",
+      "Marg ERP features",
+      "GST billing features",
+      "barcode inventory software",
+      "ERP reports",
+      "e-invoicing software",
+      "digital payment reconciliation",
+      "mobile ERP app",
+      "ERP to ERP ordering",
     ],
   },
   contact: {
-    title: "Contact ZeomTech | Start a Website, App, or Software Project",
+    title: "Contact Marg ERP | Request Billing Software Demo",
     description:
-      "Contact ZeomTech to plan your next website, mobile app, custom software, cloud migration, or digital product development project.",
+      "Contact Marg ERP to request a demo for billing, inventory, GST, accounting and ERP software.",
     path: "/contact",
     image: seoImages.contact,
-    imageAlt: "Contact ZeomTech for software development",
+    imageAlt: "Contact Marg ERP for billing software demo",
     keywords: [
-      "contact ZeomTech",
-      "hire web developers India",
-      "hire software developers India",
-      "custom software development quote",
-      "software project quote",
-      "app development consultation",
-      "website development enquiry",
+      "contact Marg ERP",
+      "Marg ERP demo",
+      "billing software demo",
+      "GST software enquiry",
+      "inventory software quote",
+      "ERP software demo",
+      "accounting software enquiry",
     ],
   },
   blogs: {
-    title: "ZeomTech Blogs | Web, App, Cloud, and Software Insights",
+    title: "Marg ERP Blogs | Billing, GST, Inventory and ERP Insights",
     description:
-      "Read practical ZeomTech articles about web development, mobile apps, cloud architecture, software delivery, and digital growth.",
+      "Read practical Marg ERP articles about GST billing, inventory management, accounting, retail operations and ERP workflows.",
     path: "/blogs",
     image: seoImages.blogs,
-    imageAlt: "ZeomTech software development blog insights",
+    imageAlt: "Marg ERP business software blog insights",
     keywords: [
-      "ZeomTech blog",
-      "software development blog",
-      "web development insights",
-      "mobile app development tips",
-      "cloud architecture articles",
-      "digital product strategy",
+      "Marg ERP blog",
+      "GST billing blog",
+      "inventory management tips",
+      "accounting software insights",
+      "retail ERP articles",
+      "distribution ERP tips",
     ],
   },
 };

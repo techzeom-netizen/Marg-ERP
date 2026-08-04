@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
   }
 
   return createSeoMetadata({
-    title: `${blog.title} | ZeomTech Blog`,
+    title: `${blog.title} | Marg ERP Blog`,
     description: blog.description,
     path: `/blogs/${blog.slug}`,
     image: blog.image,
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
     type: "article",
     publishedTime: blog.publishedAt,
     modifiedTime: blog.updatedAt || blog.publishedAt,
-    authors: ["ZeomTech"],
+    authors: ["Marg ERP"],
   });
 }
 
