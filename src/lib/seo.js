@@ -1,13 +1,13 @@
-export const siteUrl = "https://zeomtech.in";
-const siteName = "ZeomTech";
-const defaultAuthor = "ZeomTech";
-const defaultThemeColor = "#0B4DB8";
+export const siteUrl = "https://marg-erp.local";
+const siteName = "Marg ERP";
+const defaultAuthor = "Marg ERP";
+const defaultThemeColor = "#d91f2b";
 export const defaultLocale = "en_IN";
-export const businessEmail = "techzeom@gmail.com";
-export const businessPhone = "+91-8271927132";
+export const businessEmail = "support@margerp.com";
+export const businessPhone = "011-30969600";
 export const businessLocation = {
-  city: "Bengaluru",
-  region: "Karnataka",
+  city: "Delhi",
+  region: "Delhi",
   country: "IN",
 };
 
@@ -235,23 +235,21 @@ export { absoluteUrl, siteName };
 
 export const pageSeo = {
   home: {
-    title: "Marg ERP | Custom Software, Web, App, and Cloud Development Company",
+    title: "Marg ERP | GST Billing, Inventory & Accounting Software",
     description:
-      "ZeomTech is a custom software development company in India building SEO-friendly websites, mobile apps, cloud platforms, and enterprise software for growing businesses.",
+      "Marg ERP style homepage for GST billing, inventory management, accounting, e-invoicing, payment reconciliation and ERP software solutions.",
     path: "/",
     image: seoImages.home,
-    imageAlt: "ZeomTech digital product development preview",
+    imageAlt: "Marg ERP billing and accounting software preview",
     keywords: [
-      "ZeomTech",
-      "web development company India",
-      "mobile app development company",
-      "software development services",
-      "custom software development company",
-      "web app development services",
-      "cloud solutions company",
-      "digital product development",
-      "hire React developers",
-      "Next.js development company",
+      "Marg ERP",
+      "GST billing software",
+      "accounting software India",
+      "inventory management software",
+      "ERP software for retail",
+      "pharmacy billing software",
+      "distribution software",
+      "manufacturing ERP software",
     ],
   },
   about: {

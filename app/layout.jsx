@@ -13,8 +13,8 @@ export const metadata = {
     default: pageSeo.home.title,
     template: "%s",
   },
-  applicationName: "ZeomTech",
-  category: "technology",
+  applicationName: "Marg ERP",
+  category: "business software",
   icons: {
     icon: [
       {
@@ -29,7 +29,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#0B4DB8",
+  themeColor: "#d91f2b",
 };
 
 export default function RootLayout({ children }) {
